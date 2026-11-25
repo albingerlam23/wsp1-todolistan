@@ -1,0 +1,22 @@
+<h1>Skapa ny Todo</h1>
+
+<form action="/todos" method="POST">
+  <div>
+    <label for="name">Namn:</label><br>
+    <input type="text" id="name" name="name" required>
+  </div>
+
+  <br>
+
+  <div>
+    <label for="description">Beskrivning:</label><br>
+    <textarea id="description" name="description"></textarea>
+  </div>
+
+  <br>
+
+  <button type="submit">Spara todo</button>
+</form>
+
+<br>
+<a href="/todos">Tillbaka</a>

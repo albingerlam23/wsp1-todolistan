@@ -15,7 +15,7 @@ db.execute('CREATE TABLE todos (
             description TEXT,
             completed INTEGER DEFAULT 0 )')
 
-db.execute('CREATE TABLE categories')
+#db.execute('CREATE TABLE categories')
 
 puts "🍎 Fyller på med data..."
 db.execute('INSERT INTO todos (name, description, completed) VALUES ("Köp mjölk", "3 lite mellanmjölk, eko", 1)')
