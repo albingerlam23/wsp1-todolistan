@@ -1,6 +1,6 @@
 <h1>Mina Todos</h1>
 
-<a href="/todos/new">Skapa ny todo</a>
+<a href="/todos/new" class="btn" style="max-width: 200px;">Skapa ny todo</a>
 
 <ul>
   <% @todos.each do |todo| %>
@@ -9,6 +9,13 @@
         <strong><%= todo['name'] %></strong>
       </a>
       <p><%= todo['description'] %></p>
+      <p><strong>Status:</strong> <%= todo['done'] == 1 ? 'Klar' : 'Inte klar' %></p>
+
+      <a href="/todos/<%= todo['id'] %>/edit" class="btn">Ändra</a>
+
+      <form action="/todos/<%= todo['id'] %>/delete" method="POST" style="border: none; padding: 0;">
+        <button type="submit">Ta bort</button>
+      </form>
     </li>
   <% end %>
-</ul> 
+</ul>

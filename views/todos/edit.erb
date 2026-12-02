@@ -1,0 +1,18 @@
+<h1>Ändra Todo</h1>
+
+<form action="/todos/<%= @todo['id'] %>/update" method="POST">
+  <div>
+    <label for="name">Namn:</label><br>
+    <input type="text" id="name" name="name" value="<%= @todo['name'] %>" required>
+  </div>
+
+  <div>
+    <label for="description">Beskrivning:</label><br>
+    <textarea id="description" name="description"><%= @todo['description'] %></textarea>
+  </div>
+
+  <button type="submit">Uppdatera</button>
+</form>
+
+<br>
+<a href="/todos">Tillbaka</a>
